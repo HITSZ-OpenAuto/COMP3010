@@ -10,6 +10,9 @@ name = "张晓峰"
 [[lecturers.items.reviews]]
 content = "经验老到，对数据库这门课有自己的理解。从 18 级开始由 zxf 老师主管出考试题，由于老师有工业界背景，出的题常常让学生们摸不着头脑。具体可参加 `exam` 目录下的回忆。"
 
+[[lecturers.summary]]
+content = "理论课助教应该只负责改作业。"
+
 [[sections]]
 title = "关于考试"
 
@@ -35,10 +38,11 @@ content = """
 """
 
 [[sections]]
-title = "作业"
+title = "关于作业"
 
 [[sections.items]]
 content = """
 两次作业，只覆盖了前几章的内容。
+
 考试前会发布作业题的答案供复习。
 """
